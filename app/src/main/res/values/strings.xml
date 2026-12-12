@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ilha Dinâmica</string>
+    <string name="acc_desc">Permite que a Ilha Dinâmica seja desenhada em cima da barra de status, no lugar da câmera, e se expanda quando chegar uma notificação. O app não lê o conteúdo das telas.</string>
+</resources>
